@@ -360,7 +360,7 @@
  "es": {
   "country": "es",
   "name": "Espanha",
-  "updated": "Sat, 28 Nov 2026 22:19:13 +0000",
+  "updated": "Mon, 30 Nov 2026 16:56:59 +0000",
   "source": "Apple Music — músicas mais tocadas",
   "songs": [
    {
@@ -372,52 +372,52 @@
    },
    {
     "rank": 2,
-    "title": "Los Diablos",
-    "artist": "Anuel AA, Cosculluela & Chris Jedi",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/los-diablos/6839341139?i=6839341144"
-   },
-   {
-    "rank": 3,
     "title": "Neblina (feat. Ovy On the Drums)",
     "artist": "Anuel AA",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/neblina-feat-ovy-on-the-drums/6839341139?i=6839341146"
    },
    {
-    "rank": 4,
+    "rank": 3,
     "title": "RETRICA",
     "artist": "Lucho RK",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
    },
    {
-    "rank": 5,
-    "title": "Bichote",
-    "artist": "Anuel AA",
+    "rank": 4,
+    "title": "Los Diablos",
+    "artist": "Anuel AA, Cosculluela & Chris Jedi",
     "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/bichote/6839341139?i=6839341145"
+    "url": "https://music.apple.com/es/album/los-diablos/6839341139?i=6839341144"
    },
    {
-    "rank": 6,
+    "rank": 5,
     "title": "BbY WOW",
     "artist": "KAROL G, Judeline & rusowsky",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
    },
    {
-    "rank": 7,
-    "title": "Drogas y Depresion",
+    "rank": 6,
+    "title": "Bichote",
     "artist": "Anuel AA",
     "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/drogas-y-depresion/6839341139?i=6839341495"
+    "url": "https://music.apple.com/es/album/bichote/6839341139?i=6839341145"
    },
    {
-    "rank": 8,
+    "rank": 7,
     "title": "Instagram (feat. Blessd & Wisin)",
     "artist": "Anuel AA",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/instagram-feat-blessd-wisin/6839341139?i=6839341512"
+   },
+   {
+    "rank": 8,
+    "title": "Drogas y Depresion",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/drogas-y-depresion/6839341139?i=6839341495"
    },
    {
     "rank": 9,
@@ -428,80 +428,80 @@
    },
    {
     "rank": 10,
-    "title": "LA GRACIOSA",
-    "artist": "Quevedo & Elvis Crespo",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
-   },
-   {
-    "rank": 11,
-    "title": "Tal Vez Un Ignorante Fui (feat. ROA)",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/tal-vez-un-ignorante-fui-feat-roa/6839341139?i=6839341515"
-   },
-   {
-    "rank": 12,
     "title": "RIGHT NOW",
     "artist": "Lucho RK",
     "genre": null,
     "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
    },
    {
+    "rank": 11,
+    "title": "LA GRACIOSA",
+    "artist": "Quevedo & Elvis Crespo",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
+   },
+   {
+    "rank": 12,
+    "title": "Tal Vez Un Ignorante Fui (feat. ROA)",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/tal-vez-un-ignorante-fui-feat-roa/6839341139?i=6839341515"
+   },
+   {
     "rank": 13,
-    "title": "Marc Anthony",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/marc-anthony/6839341139?i=6839341819"
-   },
-   {
-    "rank": 14,
-    "title": "Se Toco El T#tito Con Mi Gl*ck",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/se-toco-el-t-tito-con-mi-gl-ck/6839341139?i=6839341152"
-   },
-   {
-    "rank": 15,
-    "title": "Y Que?",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/y-que/6839341139?i=6839341506"
-   },
-   {
-    "rank": 16,
     "title": "Te Imagino",
     "artist": "Myke Towers",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/te-imagino/6823686091?i=6823686094"
    },
    {
-    "rank": 17,
-    "title": "CONTIGO",
-    "artist": "Lucho RK",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/contigo/6817338538?i=6817338546"
-   },
-   {
-    "rank": 18,
+    "rank": 14,
     "title": "SUMISA",
     "artist": "Lucho RK",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/sumisa/6817338538?i=6817338555"
    },
    {
-    "rank": 19,
-    "title": "El Nene 2",
+    "rank": 15,
+    "title": "CONTIGO",
+    "artist": "Lucho RK",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/contigo/6817338538?i=6817338546"
+   },
+   {
+    "rank": 16,
+    "title": "SOY MEJOR 2.0",
+    "artist": "Kristina, Quevedo & Came Beats",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
+   },
+   {
+    "rank": 17,
+    "title": "Marc Anthony",
     "artist": "Anuel AA",
     "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/el-nene-2/6839341139?i=6839341818"
+    "url": "https://music.apple.com/es/album/marc-anthony/6839341139?i=6839341819"
+   },
+   {
+    "rank": 18,
+    "title": "Se Toco El T#tito Con Mi Gl*ck",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/se-toco-el-t-tito-con-mi-gl-ck/6839341139?i=6839341152"
+   },
+   {
+    "rank": 19,
+    "title": "Y Que?",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/y-que/6839341139?i=6839341506"
    },
    {
     "rank": 20,
-    "title": "Dile",
+    "title": "Vuelve",
     "artist": "Anuel AA",
     "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/dile/6839341139?i=6839341504"
+    "url": "https://music.apple.com/es/album/vuelve/6839341139?i=6839341498"
    },
    {
     "rank": 21,
@@ -512,59 +512,59 @@
    },
    {
     "rank": 22,
-    "title": "SOY MEJOR 2.0",
-    "artist": "Kristina, Quevedo & Came Beats",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
-   },
-   {
-    "rank": 23,
-    "title": "Vuelve",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/vuelve/6839341139?i=6839341498"
-   },
-   {
-    "rank": 24,
-    "title": "SUPERESTRELLA",
-    "artist": "Aitana",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/superestrella/1814146266?i=1814146675"
-   },
-   {
-    "rank": 25,
-    "title": "Yonaguni",
-    "artist": "Bad Bunny",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/yonaguni/1570323047?i=1570323056"
-   },
-   {
-    "rank": 26,
-    "title": "Tremendo Desastre",
-    "artist": "Myke Towers & Rauw Alejandro",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/tremendo-desastre/6834112503?i=6834112504"
-   },
-   {
-    "rank": 27,
-    "title": "AIRE",
-    "artist": "Lucho RK",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/aire/6784833436?i=6784833437"
-   },
-   {
-    "rank": 28,
     "title": "LA NOCHE DE ANOCHE",
     "artist": "Bad Bunny & ROSALÍA",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/la-noche-de-anoche/1542102907?i=1542103215"
    },
    {
-    "rank": 29,
+    "rank": 23,
+    "title": "Yonaguni",
+    "artist": "Bad Bunny",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/yonaguni/1570323047?i=1570323056"
+   },
+   {
+    "rank": 24,
+    "title": "Dile",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/dile/6839341139?i=6839341504"
+   },
+   {
+    "rank": 25,
+    "title": "El Nene 2",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/el-nene-2/6839341139?i=6839341818"
+   },
+   {
+    "rank": 26,
+    "title": "AIRE",
+    "artist": "Lucho RK",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/aire/6784833436?i=6784833437"
+   },
+   {
+    "rank": 27,
+    "title": "SUPERESTRELLA",
+    "artist": "Aitana",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/superestrella/1814146266?i=1814146675"
+   },
+   {
+    "rank": 28,
     "title": "SORDO DE UN PIE (interludio)",
     "artist": "Lucho RK",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/sordo-de-un-pie-interludio/6817338538?i=6817338666"
+   },
+   {
+    "rank": 29,
+    "title": "Tremendo Desastre",
+    "artist": "Myke Towers & Rauw Alejandro",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/tremendo-desastre/6834112503?i=6834112504"
    },
    {
     "rank": 30,
@@ -582,80 +582,80 @@
    },
    {
     "rank": 32,
-    "title": "Si Me Matan A Balazos (feat. Fuerza Regida)",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/si-me-matan-a-balazos-feat-fuerza-regida/6839341139?i=6839341822"
-   },
-   {
-    "rank": 33,
     "title": "La Falda",
     "artist": "Judeline",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/la-falda/6819177800?i=6819178076"
    },
    {
-    "rank": 34,
-    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-    "genre": "Alternativa",
-    "url": "https://music.apple.com/es/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
-   },
-   {
-    "rank": 35,
-    "title": "pa ti toa <3",
-    "artist": "Ana Mena & Lola Indigo",
-    "genre": "Pop",
-    "url": "https://music.apple.com/es/album/pa-ti-toa-3/6774634328?i=6774634329"
-   },
-   {
-    "rank": 36,
-    "title": "AL GOLPITO",
-    "artist": "Quevedo & Nueva Línea",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/al-golpito/1894271358?i=1894271858"
-   },
-   {
-    "rank": 37,
-    "title": "KOKO",
-    "artist": "Omar Courtz",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/koko/1877481995?i=1877482633"
-   },
-   {
-    "rank": 38,
-    "title": "Las mas bonitas son p#tas",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/las-mas-bonitas-son-p-tas/6839341139?i=6839341509"
-   },
-   {
-    "rank": 39,
-    "title": "Donde Hubo Fuego Cenizas Quedan",
-    "artist": "Anuel AA",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/donde-hubo-fuego-cenizas-quedan/6839341139?i=6839341820"
-   },
-   {
-    "rank": 40,
+    "rank": 33,
     "title": "CONQUISTADOR",
     "artist": "Gonzy & Sech",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/conquistador/6829065554?i=6829065561"
    },
    {
-    "rank": 41,
+    "rank": 34,
+    "title": "Si Me Matan A Balazos (feat. Fuerza Regida)",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/si-me-matan-a-balazos-feat-fuerza-regida/6839341139?i=6839341822"
+   },
+   {
+    "rank": 35,
+    "title": "AL GOLPITO",
+    "artist": "Quevedo & Nueva Línea",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/al-golpito/1894271358?i=1894271858"
+   },
+   {
+    "rank": 36,
+    "title": "KOKO",
+    "artist": "Omar Courtz",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/koko/1877481995?i=1877482633"
+   },
+   {
+    "rank": 37,
+    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+    "genre": "Alternativa",
+    "url": "https://music.apple.com/es/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+   },
+   {
+    "rank": 38,
+    "title": "pa ti toa <3",
+    "artist": "Ana Mena & Lola Indigo",
+    "genre": "Pop",
+    "url": "https://music.apple.com/es/album/pa-ti-toa-3/6774634328?i=6774634329"
+   },
+   {
+    "rank": 39,
     "title": "Ojitos Lindos",
     "artist": "Bad Bunny & Bomba Estéreo",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/ojitos-lindos/1622045624?i=1622045962"
    },
    {
-    "rank": 42,
+    "rank": 40,
+    "title": "Las mas bonitas son p#tas",
+    "artist": "Anuel AA",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/las-mas-bonitas-son-p-tas/6839341139?i=6839341509"
+   },
+   {
+    "rank": 41,
     "title": "Bonito, Bonito",
     "artist": "Thiago Navarro Music",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/bonito-bonito/6810810194?i=6810810195"
+   },
+   {
+    "rank": 42,
+    "title": "Dardos",
+    "artist": "Romeo Santos & Prince Royce",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/dardos/1848960616?i=1848960624"
    },
    {
     "rank": 43,
@@ -666,10 +666,10 @@
    },
    {
     "rank": 44,
-    "title": "Dardos",
-    "artist": "Romeo Santos & Prince Royce",
+    "title": "Donde Hubo Fuego Cenizas Quedan",
+    "artist": "Anuel AA",
     "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/dardos/1848960616?i=1848960624"
+    "url": "https://music.apple.com/es/album/donde-hubo-fuego-cenizas-quedan/6839341139?i=6839341820"
    },
    {
     "rank": 45,
@@ -694,31 +694,31 @@
    },
    {
     "rank": 48,
-    "title": "Si Antes Te Hubiera Conocido",
-    "artist": "KAROL G",
-    "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/si-antes-te-hubiera-conocido/1752031533?i=1752031539"
-   },
-   {
-    "rank": 49,
     "title": "Dile a El",
     "artist": "Rauw Alejandro",
     "genre": "Música latina",
     "url": "https://music.apple.com/es/album/dile-a-el/1536861742?i=1536861744"
    },
    {
-    "rank": 50,
-    "title": "Se Preparó",
-    "artist": "Ozuna",
+    "rank": 49,
+    "title": "Callaíta",
+    "artist": "Bad Bunny & Tainy",
     "genre": "Música latina",
-    "url": "https://music.apple.com/es/album/se-prepar%C3%B3/1269285897?i=1269286798"
+    "url": "https://music.apple.com/es/album/calla%C3%ADta/1465503234?i=1465503235"
+   },
+   {
+    "rank": 50,
+    "title": "Si Antes Te Hubiera Conocido",
+    "artist": "KAROL G",
+    "genre": "Música latina",
+    "url": "https://music.apple.com/es/album/si-antes-te-hubiera-conocido/1752031533?i=1752031539"
    }
   ]
  },
  "gb": {
   "country": "gb",
   "name": "Reino Unido",
-  "updated": "Sat, 28 Nov 2026 22:19:14 +0000",
+  "updated": "Mon, 30 Nov 2026 16:56:59 +0000",
   "source": "Apple Music — músicas mais tocadas",
   "songs": [
    {
@@ -793,10 +793,10 @@
    },
    {
     "rank": 11,
-    "title": "It's the Most Wonderful Time of the Year",
-    "artist": "Andy Williams",
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
     "genre": null,
-    "url": "https://music.apple.com/gb/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+    "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
    },
    {
     "rank": 12,
@@ -807,10 +807,10 @@
    },
    {
     "rank": 13,
-    "title": "Santa Tell Me",
-    "artist": "Ariana Grande",
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
     "genre": null,
-    "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
+    "url": "https://music.apple.com/gb/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
    },
    {
     "rank": 14,
@@ -821,10 +821,10 @@
    },
    {
     "rank": 15,
-    "title": "Housewife",
-    "artist": "Tate McRae",
-    "genre": "Pop",
-    "url": "https://music.apple.com/gb/album/housewife/6822497770?i=6822497774"
+    "title": "Do They Know It's Christmas? (1984 Version)",
+    "artist": "Band Aid",
+    "genre": "Rock",
+    "url": "https://music.apple.com/gb/album/do-they-know-its-christmas-1984-version/1444400806?i=1444400808"
    },
    {
     "rank": 16,
@@ -835,73 +835,73 @@
    },
    {
     "rank": 17,
-    "title": "Do They Know It's Christmas? (1984 Version)",
-    "artist": "Band Aid",
-    "genre": "Rock",
-    "url": "https://music.apple.com/gb/album/do-they-know-its-christmas-1984-version/1444400806?i=1444400808"
+    "title": "Housewife",
+    "artist": "Tate McRae",
+    "genre": "Pop",
+    "url": "https://music.apple.com/gb/album/housewife/6822497770?i=6822497774"
    },
    {
     "rank": 18,
-    "title": "Movin' To The Sun",
-    "artist": "HUGEL, Imael Angel & Ultra Naté",
-    "genre": "Electronic",
-    "url": "https://music.apple.com/gb/album/movin-to-the-sun/6769069923?i=6769070199"
-   },
-   {
-    "rank": 19,
     "title": "Great Expectation",
     "artist": "SIENNA SPIRO",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/great-expectation/6769552402?i=6769552411"
    },
    {
-    "rank": 20,
-    "title": "Rein Me In",
-    "artist": "Sam Fender & Olivia Dean",
-    "genre": "Alternative",
-    "url": "https://music.apple.com/gb/album/rein-me-in/1820918466?i=1820918468"
+    "rank": 19,
+    "title": "Movin' To The Sun",
+    "artist": "HUGEL, Imael Angel & Ultra Naté",
+    "genre": "Electronic",
+    "url": "https://music.apple.com/gb/album/movin-to-the-sun/6769069923?i=6769070199"
    },
    {
-    "rank": 21,
+    "rank": 20,
     "title": "My Body Isn't Ready",
     "artist": "sombr",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080"
    },
    {
-    "rank": 22,
+    "rank": 21,
     "title": "Merry Xmas Everybody",
     "artist": "Slade",
     "genre": "Rock",
     "url": "https://music.apple.com/gb/album/merry-xmas-everybody/6781238588?i=6781238591"
    },
    {
+    "rank": 22,
+    "title": "Rein Me In",
+    "artist": "Sam Fender & Olivia Dean",
+    "genre": "Alternative",
+    "url": "https://music.apple.com/gb/album/rein-me-in/1820918466?i=1820918468"
+   },
+   {
     "rank": 23,
-    "title": "Man I Need",
-    "artist": "Olivia Dean",
-    "genre": "Pop",
-    "url": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509"
+    "title": "Snowman",
+    "artist": "Sia",
+    "genre": null,
+    "url": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017"
    },
    {
     "rank": 24,
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "genre": "Country",
-    "url": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150"
-   },
-   {
-    "rank": 25,
     "title": "Mistletoe",
     "artist": "Justin Bieber",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/mistletoe/1440667793?i=1440667795"
    },
    {
+    "rank": 25,
+    "title": "Man I Need",
+    "artist": "Olivia Dean",
+    "genre": "Pop",
+    "url": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509"
+   },
+   {
     "rank": 26,
-    "title": "Snowman",
-    "artist": "Sia",
-    "genre": null,
-    "url": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017"
+    "title": "Run Away With Me",
+    "artist": "Carly Rae Jepsen",
+    "genre": "Pop",
+    "url": "https://music.apple.com/gb/album/run-away-with-me/1833371779?i=1833371780"
    },
    {
     "rank": 27,
@@ -912,31 +912,31 @@
    },
    {
     "rank": 28,
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "genre": "Country",
+    "url": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150"
+   },
+   {
+    "rank": 29,
     "title": "Sleigh Ride",
     "artist": "The Ronettes",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/sleigh-ride/336036941?i=336037282"
    },
    {
-    "rank": 29,
-    "title": "Run Away With Me",
-    "artist": "Carly Rae Jepsen",
-    "genre": "Pop",
-    "url": "https://music.apple.com/gb/album/run-away-with-me/1833371779?i=1833371780"
-   },
-   {
     "rank": 30,
-    "title": "Feliz Navidad",
-    "artist": "José Feliciano",
-    "genre": null,
-    "url": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558"
-   },
-   {
-    "rank": 31,
     "title": "Christmas (Baby Please Come Home)",
     "artist": "Darlene Love",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/christmas-baby-please-come-home/336036941?i=336037344"
+   },
+   {
+    "rank": 31,
+    "title": "Feliz Navidad",
+    "artist": "José Feliciano",
+    "genre": null,
+    "url": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558"
    },
    {
     "rank": 32,
@@ -954,45 +954,45 @@
    },
    {
     "rank": 34,
-    "title": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
-    "genre": null,
-    "url": "https://music.apple.com/gb/album/jingle-bell-rock/1358462130?i=1358462132"
-   },
-   {
-    "rank": 35,
     "title": "Stop the Cavalry",
     "artist": "Jona Lewie",
     "genre": "Rock",
     "url": "https://music.apple.com/gb/album/stop-the-cavalry/1365039535?i=1365040125"
    },
    {
+    "rank": 35,
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "genre": null,
+    "url": "https://music.apple.com/gb/album/jingle-bell-rock/1358462130?i=1358462132"
+   },
+   {
     "rank": 36,
-    "title": "Boston",
-    "artist": "STELLA LEFTY",
-    "genre": "Country",
-    "url": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093"
-   },
-   {
-    "rank": 37,
-    "title": "Wonderful Christmastime (Edited Version)",
-    "artist": "Paul McCartney",
-    "genre": "Rock",
-    "url": "https://music.apple.com/gb/album/wonderful-christmastime-edited-version/1440953750?i=1440953981"
-   },
-   {
-    "rank": 38,
     "title": "take me home (4 christmas)",
     "artist": "Olivia Rodrigo",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/take-me-home-4-christmas/6829976175?i=6829976181"
    },
    {
-    "rank": 39,
+    "rank": 37,
     "title": "the cure",
     "artist": "Olivia Rodrigo",
     "genre": "Pop",
     "url": "https://music.apple.com/gb/album/the-cure/1889992111?i=1889992123"
+   },
+   {
+    "rank": 38,
+    "title": "Wonderful Christmastime (Edited Version)",
+    "artist": "Paul McCartney",
+    "genre": "Rock",
+    "url": "https://music.apple.com/gb/album/wonderful-christmastime-edited-version/1440953750?i=1440953981"
+   },
+   {
+    "rank": 39,
+    "title": "Boston",
+    "artist": "STELLA LEFTY",
+    "genre": "Country",
+    "url": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093"
    },
    {
     "rank": 40,
@@ -1017,38 +1017,38 @@
    },
    {
     "rank": 43,
+    "title": "Holly Jolly Christmas",
+    "artist": "Michael Bublé",
+    "genre": null,
+    "url": "https://music.apple.com/gb/album/holly-jolly-christmas/669854820?i=669854837"
+   },
+   {
+    "rank": 44,
     "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
     "artist": "Frank Sinatra",
     "genre": null,
     "url": "https://music.apple.com/gb/album/let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet/923608491?i=923608498"
    },
    {
-    "rank": 44,
+    "rank": 45,
     "title": "Carol of the Bells",
     "artist": "John Williams",
     "genre": "Soundtrack",
     "url": "https://music.apple.com/gb/album/carol-of-the-bells/1049526462?i=1049529730"
    },
    {
-    "rank": 45,
+    "rank": 46,
     "title": "Lies (feat. Lana Del Rey)",
     "artist": "Zach Bryan & Lana Del Rey",
     "genre": "Country",
     "url": "https://music.apple.com/gb/album/lies-feat-lana-del-rey/6822944288?i=6822944296"
    },
    {
-    "rank": 46,
+    "rank": 47,
     "title": "The Sun Will Never Settle",
     "artist": "Kingfishr",
     "genre": "Alternative",
     "url": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564"
-   },
-   {
-    "rank": 47,
-    "title": "Babydoll",
-    "artist": "Jamie Miller & Antonio Cipriano",
-    "genre": "Pop",
-    "url": "https://music.apple.com/gb/album/babydoll/6812888324?i=6812888327"
    },
    {
     "rank": 48,
@@ -1059,24 +1059,24 @@
    },
    {
     "rank": 49,
-    "title": "Patient Zero",
-    "artist": "Taylor Swift",
-    "genre": "Pop",
-    "url": "https://music.apple.com/gb/album/patient-zero/6814997249?i=6814997425"
+    "title": "Santa Claus Is Coming To Town",
+    "artist": "Jackson 5",
+    "genre": null,
+    "url": "https://music.apple.com/gb/album/santa-claus-is-coming-to-town/1452949481?i=1452949489"
    },
    {
     "rank": 50,
-    "title": "Ordinary",
-    "artist": "Alex Warren",
+    "title": "Babydoll",
+    "artist": "Jamie Miller & Antonio Cipriano",
     "genre": "Pop",
-    "url": "https://music.apple.com/gb/album/ordinary/1793663382?i=1793663645"
+    "url": "https://music.apple.com/gb/album/babydoll/6812888324?i=6812888327"
    }
   ]
  },
  "fr": {
   "country": "fr",
   "name": "França",
-  "updated": "Sat, 28 Nov 2026 22:19:15 +0000",
+  "updated": "Mon, 30 Nov 2026 16:57:00 +0000",
   "source": "Apple Music — músicas mais tocadas",
   "songs": [
    {
@@ -1095,17 +1095,17 @@
    },
    {
     "rank": 3,
-    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-    "genre": "Alternative",
-    "url": "https://music.apple.com/fr/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
-   },
-   {
-    "rank": 4,
     "title": "ÇA CHAUFFE",
     "artist": "SDM",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/%C3%A7a-chauffe/6816215989?i=6816216709"
+   },
+   {
+    "rank": 4,
+    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+    "genre": "Alternative",
+    "url": "https://music.apple.com/fr/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
    },
    {
     "rank": 5,
@@ -1123,10 +1123,10 @@
    },
    {
     "rank": 7,
-    "title": "Mélo Décalé",
-    "artist": "Tiakola",
+    "title": "Roulette Russe",
+    "artist": "Lagui",
     "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
+    "url": "https://music.apple.com/fr/album/roulette-russe/6836810678?i=6836810683"
    },
    {
     "rank": 8,
@@ -1137,17 +1137,17 @@
    },
    {
     "rank": 9,
+    "title": "Mélo Décalé",
+    "artist": "Tiakola",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
+   },
+   {
+    "rank": 10,
     "title": "4",
     "artist": "Mauvais Djo",
     "genre": "Musique",
     "url": "https://music.apple.com/fr/album/4/6813131391?i=6813131762"
-   },
-   {
-    "rank": 10,
-    "title": "Roulette Russe",
-    "artist": "Lagui",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/roulette-russe/6836810678?i=6836810683"
    },
    {
     "rank": 11,
@@ -1158,31 +1158,31 @@
    },
    {
     "rank": 12,
+    "title": "Tchiki",
+    "artist": "Aya Nakamura",
+    "genre": "Musique",
+    "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
+   },
+   {
+    "rank": 13,
     "title": "Bodycount",
     "artist": "Le Crime & TK",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/bodycount/6773818926?i=6773819547"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "title": "OCÉAN DE PROBLÈMES",
     "artist": "Ninho",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/oc%C3%A9an-de-probl%C3%A8mes/6830737440?i=6830738481"
    },
    {
-    "rank": 14,
+    "rank": 15,
     "title": "À l'aise (feat. L2B, MC YOSHI, Mauvais Djo & Kokosvoice)",
     "artist": "TRIANGLE DES BERMUDES",
     "genre": "Musique",
     "url": "https://music.apple.com/fr/album/%C3%A0-laise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice/1885120906?i=1885121091"
-   },
-   {
-    "rank": 15,
-    "title": "Tchiki",
-    "artist": "Aya Nakamura",
-    "genre": "Musique",
-    "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
    },
    {
     "rank": 16,
@@ -1200,59 +1200,59 @@
    },
    {
     "rank": 18,
-    "title": "DES PHOTOS DE TOI",
-    "artist": "SDM",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/des-photos-de-toi/6816215989?i=6816217185"
-   },
-   {
-    "rank": 19,
     "title": "Parfum quartier",
     "artist": "Jul",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/parfum-quartier/1666896346?i=1666897006"
    },
    {
-    "rank": 20,
-    "title": "melodrama",
-    "artist": "disiz & Theodora",
-    "genre": "Pop",
-    "url": "https://music.apple.com/fr/album/melodrama/1840188173?i=1840188177"
-   },
-   {
-    "rank": 21,
-    "title": "La Nocturne",
-    "artist": "Tiakola & Theodora",
-    "genre": "Musique",
-    "url": "https://music.apple.com/fr/album/la-nocturne/6809754889?i=6809755258"
-   },
-   {
-    "rank": 22,
+    "rank": 19,
     "title": "Ma préférée",
     "artist": "Jul & J Balvin",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/ma-pr%C3%A9f%C3%A9r%C3%A9e/6831623783?i=6831623788"
    },
    {
-    "rank": 23,
-    "title": "Wetin Day",
-    "artist": "Zed",
+    "rank": 20,
+    "title": "Kiffeuse",
+    "artist": "Leto & Aya Nakamura",
     "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/wetin-day/6824888227?i=6824888246"
+    "url": "https://music.apple.com/fr/album/kiffeuse/6826162177?i=6826164995"
    },
    {
-    "rank": 24,
+    "rank": 21,
+    "title": "DES PHOTOS DE TOI",
+    "artist": "SDM",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/des-photos-de-toi/6816215989?i=6816217185"
+   },
+   {
+    "rank": 22,
     "title": "Dis-moi que tu m'aimes",
     "artist": "Ninho",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/dis-moi-que-tu-maimes/1157195356?i=1157195547"
    },
    {
-    "rank": 25,
-    "title": "CYBERTESLA",
-    "artist": "L2B",
+    "rank": 23,
+    "title": "La Nocturne",
+    "artist": "Tiakola & Theodora",
+    "genre": "Musique",
+    "url": "https://music.apple.com/fr/album/la-nocturne/6809754889?i=6809755258"
+   },
+   {
+    "rank": 24,
+    "title": "Wetin Day",
+    "artist": "Zed",
     "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/cybertesla/6818551657?i=6818551658"
+    "url": "https://music.apple.com/fr/album/wetin-day/6824888227?i=6824888246"
+   },
+   {
+    "rank": 25,
+    "title": "melodrama",
+    "artist": "disiz & Theodora",
+    "genre": "Pop",
+    "url": "https://music.apple.com/fr/album/melodrama/1840188173?i=1840188177"
    },
    {
     "rank": 26,
@@ -1263,10 +1263,10 @@
    },
    {
     "rank": 27,
-    "title": "GRAND PALACE",
-    "artist": "SDM",
+    "title": "CYBERTESLA",
+    "artist": "L2B",
     "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/grand-palace/6816215989?i=6816216702"
+    "url": "https://music.apple.com/fr/album/cybertesla/6818551657?i=6818551658"
    },
    {
     "rank": 28,
@@ -1277,73 +1277,73 @@
    },
    {
     "rank": 29,
-    "title": "Sicario",
-    "artist": "Timal",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/sicario/6778036496?i=6778036498"
-   },
-   {
-    "rank": 30,
     "title": "VVS",
     "artist": "Ninho",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/vvs/1597121321?i=1597121648"
    },
    {
-    "rank": 31,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "genre": "Musique",
-    "url": "https://music.apple.com/fr/album/bby-wow/6796864741?i=6796864754"
-   },
-   {
-    "rank": 32,
+    "rank": 30,
     "title": "Balek (feat. Aya Nakamura, MC YOSHI, Mauvais Djo & Kokosvoice)",
     "artist": "TRIANGLE DES BERMUDES",
     "genre": "Musique",
     "url": "https://music.apple.com/fr/album/balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice/1885120906?i=1885121096"
    },
    {
-    "rank": 33,
-    "title": "Maladie",
-    "artist": "Mauvais Djo",
+    "rank": 31,
+    "title": "GRAND PALACE",
+    "artist": "SDM",
     "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/maladie/6804638349?i=6804638350"
+    "url": "https://music.apple.com/fr/album/grand-palace/6816215989?i=6816216702"
    },
    {
-    "rank": 34,
-    "title": "Kiffeuse",
-    "artist": "Leto & Aya Nakamura",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/kiffeuse/6826162177?i=6826164995"
-   },
-   {
-    "rank": 35,
-    "title": "Cuenta (feat. Meryl & Shay)",
-    "artist": "Ronisia",
-    "genre": "Musique",
-    "url": "https://music.apple.com/fr/album/cuenta-feat-meryl-shay/6811941413?i=6811941414"
-   },
-   {
-    "rank": 36,
+    "rank": 32,
     "title": "Est-ce que t'es branché ?",
     "artist": "Leto & Mous-K",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/est-ce-que-tes-branch%C3%A9/6826162177?i=6826163138"
    },
    {
-    "rank": 37,
-    "title": "Sexy Nana",
-    "artist": "Aya Nakamura & La Rvfleuze",
-    "genre": "Musique",
-    "url": "https://music.apple.com/fr/album/sexy-nana/6764794374?i=6764794375"
+    "rank": 33,
+    "title": "Sicario",
+    "artist": "Timal",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/sicario/6778036496?i=6778036498"
    },
    {
-    "rank": 38,
+    "rank": 34,
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "genre": "Musique",
+    "url": "https://music.apple.com/fr/album/bby-wow/6796864741?i=6796864754"
+   },
+   {
+    "rank": 35,
     "title": "De l'autre côté (feat. Nekfeu)",
     "artist": "Ninho",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/de-lautre-c%C3%B4t%C3%A9-feat-nekfeu/1302387092?i=1302388764"
+   },
+   {
+    "rank": 36,
+    "title": "Maladie",
+    "artist": "Mauvais Djo",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/maladie/6804638349?i=6804638350"
+   },
+   {
+    "rank": 37,
+    "title": "Dégun",
+    "artist": "Lagui",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/d%C3%A9gun/6817004093?i=6817004248"
+   },
+   {
+    "rank": 38,
+    "title": "Sexy Nana",
+    "artist": "Aya Nakamura & La Rvfleuze",
+    "genre": "Musique",
+    "url": "https://music.apple.com/fr/album/sexy-nana/6764794374?i=6764794375"
    },
    {
     "rank": 39,
@@ -1354,80 +1354,80 @@
    },
    {
     "rank": 40,
-    "title": "LE MSG",
-    "artist": "SDM",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/le-msg/6816215989?i=6816216719"
-   },
-   {
-    "rank": 41,
-    "title": "Pineapple",
-    "artist": "Leto",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/pineapple/1889302574?i=1889302578"
-   },
-   {
-    "rank": 42,
-    "title": "Dégun",
-    "artist": "Lagui",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/d%C3%A9gun/6817004093?i=6817004248"
-   },
-   {
-    "rank": 43,
-    "title": "Triste everyday",
-    "artist": "Jul",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/triste-everyday/1854190327?i=1854190356"
-   },
-   {
-    "rank": 44,
     "title": "La pétasse",
     "artist": "Aya Nakamura",
     "genre": "Musique",
     "url": "https://music.apple.com/fr/album/la-p%C3%A9tasse/6773813244?i=6773813572"
    },
    {
-    "rank": 45,
-    "title": "Mopao aye (feat. MC YOSHI, Mauvais Djo & Kokosvoice)",
-    "artist": "TRIANGLE DES BERMUDES",
-    "genre": "Musique",
-    "url": "https://music.apple.com/fr/album/mopao-aye-feat-mc-yoshi-mauvais-djo-kokosvoice/1885120906?i=1885121104"
-   },
-   {
-    "rank": 46,
-    "title": "6.35",
-    "artist": "SDM & SCH",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/6-35/6816215989?i=6816216707"
-   },
-   {
-    "rank": 47,
-    "title": "Scarface",
-    "artist": "Werenoi",
-    "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/scarface/1581451368?i=1581451369"
-   },
-   {
-    "rank": 48,
+    "rank": 41,
     "title": "Tu connais",
     "artist": "Werenoi",
     "genre": "Hip-hop/Rap",
     "url": "https://music.apple.com/fr/album/tu-connais/1707807239?i=1707807608"
    },
    {
+    "rank": 42,
+    "title": "Triste everyday",
+    "artist": "Jul",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/triste-everyday/1854190327?i=1854190356"
+   },
+   {
+    "rank": 43,
+    "title": "Mopao aye (feat. MC YOSHI, Mauvais Djo & Kokosvoice)",
+    "artist": "TRIANGLE DES BERMUDES",
+    "genre": "Musique",
+    "url": "https://music.apple.com/fr/album/mopao-aye-feat-mc-yoshi-mauvais-djo-kokosvoice/1885120906?i=1885121104"
+   },
+   {
+    "rank": 44,
+    "title": "Pineapple",
+    "artist": "Leto",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/pineapple/1889302574?i=1889302578"
+   },
+   {
+    "rank": 45,
+    "title": "LE MSG",
+    "artist": "SDM",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/le-msg/6816215989?i=6816216719"
+   },
+   {
+    "rank": 46,
+    "title": "Scarface",
+    "artist": "Werenoi",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/scarface/1581451368?i=1581451369"
+   },
+   {
+    "rank": 47,
+    "title": "Cuenta (feat. Meryl & Shay)",
+    "artist": "Ronisia",
+    "genre": "Musique",
+    "url": "https://music.apple.com/fr/album/cuenta-feat-meryl-shay/6811941413?i=6811941414"
+   },
+   {
+    "rank": 48,
+    "title": "Olivia Valere",
+    "artist": "Lagui",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/olivia-valere/6778819022?i=6778819038"
+   },
+   {
     "rank": 49,
-    "title": "Été avec toi",
-    "artist": "Adèle Castillon",
-    "genre": "Variété française",
-    "url": "https://music.apple.com/fr/album/%C3%A9t%C3%A9-avec-toi/6771462933?i=6771462936"
+    "title": "6.35",
+    "artist": "SDM & SCH",
+    "genre": "Hip-hop/Rap",
+    "url": "https://music.apple.com/fr/album/6-35/6816215989?i=6816216707"
    },
    {
     "rank": 50,
-    "title": "VIVE LA MONNAIE",
-    "artist": "GIMS & Mauvais Djo",
+    "title": "Il pleut des balles (feat. SDM)",
+    "artist": "Jul",
     "genre": "Hip-hop/Rap",
-    "url": "https://music.apple.com/fr/album/vive-la-monnaie/6791127314?i=6791127322"
+    "url": "https://music.apple.com/fr/album/il-pleut-des-balles-feat-sdm/1749947769?i=1749948531"
    }
   ]
  },
